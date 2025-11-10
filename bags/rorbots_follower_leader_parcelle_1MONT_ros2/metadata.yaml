@@ -1,0 +1,203 @@
+rosbag2_bagfile_information:
+  compression_format: ''
+  compression_mode: ''
+  custom_data: null
+  duration:
+    nanoseconds: 1334930000000
+  files:
+  - duration:
+      nanoseconds: 1334930000000
+    message_count: 1177173
+    path: rorbots_follower_leader_parcelle_1MONT_ros2.db3
+    starting_time:
+      nanoseconds_since_epoch: 200000000
+  message_count: 1177173
+  relative_file_paths:
+  - rorbots_follower_leader_parcelle_1MONT_ros2.db3
+  ros_distro: rosbags
+  starting_time:
+    nanoseconds_since_epoch: 200000000
+  storage_identifier: sqlite3
+  topics_with_message_count:
+  - message_count: 186845
+    topic_metadata:
+      name: /tf
+      offered_qos_profiles: ''
+      serialization_format: cdr
+      type: tf2_msgs/msg/TFMessage
+      type_description_hash: RIHS01_e369d0f05a23ae52508854b66f6aa0437f3449d652e8cbf22d5abe85d020f087
+  - message_count: 66737
+    topic_metadata:
+      name: /follower/localisation/twist
+      offered_qos_profiles: ''
+      serialization_format: cdr
+      type: romea_localisation_msgs/msg/Twist2DStamped
+      type_description_hash: RIHS01_2ff4090f07d1c6e136044e7a5e4fae55123dc35bc19cccf411da25065fd87945
+  - message_count: 66733
+    topic_metadata:
+      name: /leader/localisation/twist
+      offered_qos_profiles: ''
+      serialization_format: cdr
+      type: romea_localisation_msgs/msg/Twist2DStamped
+      type_description_hash: RIHS01_2ff4090f07d1c6e136044e7a5e4fae55123dc35bc19cccf411da25065fd87945
+  - message_count: 26691
+    topic_metadata:
+      name: /follower/localisation/filtered_odom
+      offered_qos_profiles: ''
+      serialization_format: cdr
+      type: nav_msgs/msg/Odometry
+      type_description_hash: RIHS01_3cc97dc7fb7502f8714462c526d369e35b603cfc34d946e3f2eda2766dfec6e0
+  - message_count: 26684
+    topic_metadata:
+      name: /leader/localisation/filtered_odom
+      offered_qos_profiles: ''
+      serialization_format: cdr
+      type: nav_msgs/msg/Odometry
+      type_description_hash: RIHS01_3cc97dc7fb7502f8714462c526d369e35b603cfc34d946e3f2eda2766dfec6e0
+  - message_count: 26669
+    topic_metadata:
+      name: /leader/platoon/path_matching_info
+      offered_qos_profiles: ''
+      serialization_format: cdr
+      type: romea_path_msgs/msg/PathMatchingInfo2D
+      type_description_hash: RIHS01_8c103448efb6bf00d2685ad34d8a42ccb7643f66913eb641a23d6a3494bce354
+  - message_count: 130351
+    topic_metadata:
+      name: /follower/imu/data
+      offered_qos_profiles: ''
+      serialization_format: cdr
+      type: sensor_msgs/msg/Imu
+      type_description_hash: RIHS01_7d9a00ff131080897a5ec7e26e315954b8eae3353c3f995c55faf71574000b5b
+  - message_count: 66696
+    topic_metadata:
+      name: /follower/alpo_driver/joint_states
+      offered_qos_profiles: ''
+      serialization_format: cdr
+      type: sensor_msgs/msg/JointState
+      type_description_hash: RIHS01_a13ee3a330e346c9d87b5aa18d24e11690752bd33a0350f11c5882bc9179260e
+  - message_count: 27617
+    topic_metadata:
+      name: /follower/alpo_driver/ackermann_controller/desired_state
+      offered_qos_profiles: ''
+      serialization_format: cdr
+      type: sensor_msgs/msg/JointState
+      type_description_hash: RIHS01_a13ee3a330e346c9d87b5aa18d24e11690752bd33a0350f11c5882bc9179260e
+  - message_count: 66703
+    topic_metadata:
+      name: /leader/furrow_following/detection/odom
+      offered_qos_profiles: ''
+      serialization_format: cdr
+      type: geometry_msgs/msg/Pose
+      type_description_hash: RIHS01_d501954e9476cea2996984e812054b68026ae0bfae789d9a10b23daf35cc90fa
+  - message_count: 66583
+    topic_metadata:
+      name: /leader/lidar/scan
+      offered_qos_profiles: ''
+      serialization_format: cdr
+      type: sensor_msgs/msg/LaserScan
+      type_description_hash: RIHS01_64c191398013af96509d518dac71d5164f9382553fce5c1f8cca5be7924bd828
+  - message_count: 128978
+    topic_metadata:
+      name: /leader/imu/data
+      offered_qos_profiles: ''
+      serialization_format: cdr
+      type: sensor_msgs/msg/Imu
+      type_description_hash: RIHS01_7d9a00ff131080897a5ec7e26e315954b8eae3353c3f995c55faf71574000b5b
+  - message_count: 40023
+    topic_metadata:
+      name: /follower/gps/nmea_sentence
+      offered_qos_profiles: ''
+      serialization_format: cdr
+      type: nmea_msgs/msg/Sentence
+      type_description_hash: RIHS01_67d3d300e23d1d018584731cd9642ffb4c78d12da1f483d3f2be3a9396c40984
+  - message_count: 13341
+    topic_metadata:
+      name: /follower/gps/fix
+      offered_qos_profiles: ''
+      serialization_format: cdr
+      type: sensor_msgs/msg/NavSatFix
+      type_description_hash: RIHS01_62223ab3fe210a15976021da7afddc9e200dc9ec75231c1b6a557fc598a65404
+  - message_count: 16676
+    topic_metadata:
+      name: /follower/lidar2/points
+      offered_qos_profiles: ''
+      serialization_format: cdr
+      type: sensor_msgs/msg/PointCloud2
+      type_description_hash: RIHS01_9198cabf7da3796ae6fe19c4cb3bdd3525492988c70522628af5daa124bae2b5
+  - message_count: 40020
+    topic_metadata:
+      name: /leader/gps/nmea_sentence
+      offered_qos_profiles: ''
+      serialization_format: cdr
+      type: nmea_msgs/msg/Sentence
+      type_description_hash: RIHS01_67d3d300e23d1d018584731cd9642ffb4c78d12da1f483d3f2be3a9396c40984
+  - message_count: 13340
+    topic_metadata:
+      name: /leader/gps/fix
+      offered_qos_profiles: ''
+      serialization_format: cdr
+      type: sensor_msgs/msg/NavSatFix
+      type_description_hash: RIHS01_62223ab3fe210a15976021da7afddc9e200dc9ec75231c1b6a557fc598a65404
+  - message_count: 66698
+    topic_metadata:
+      name: /leader/alpo_driver/joint_states
+      offered_qos_profiles: ''
+      serialization_format: cdr
+      type: sensor_msgs/msg/JointState
+      type_description_hash: RIHS01_a13ee3a330e346c9d87b5aa18d24e11690752bd33a0350f11c5882bc9179260e
+  - message_count: 46463
+    topic_metadata:
+      name: /leader/alpo_driver/ackermann_controller/desired_state
+      offered_qos_profiles: ''
+      serialization_format: cdr
+      type: sensor_msgs/msg/JointState
+      type_description_hash: RIHS01_a13ee3a330e346c9d87b5aa18d24e11690752bd33a0350f11c5882bc9179260e
+  - message_count: 13325
+    topic_metadata:
+      name: /follower/alpo_driver/ackermann_controller/odom
+      offered_qos_profiles: ''
+      serialization_format: cdr
+      type: nav_msgs/msg/Odometry
+      type_description_hash: RIHS01_3cc97dc7fb7502f8714462c526d369e35b603cfc34d946e3f2eda2766dfec6e0
+  - message_count: 13337
+    topic_metadata:
+      name: /follower/alpo_driver/ackermann_controller/drive_state
+      offered_qos_profiles: ''
+      serialization_format: cdr
+      type: ackermann_msgs/msg/AckermannDriveStamped
+      type_description_hash: RIHS01_48ca7612a08d3bb72744fd98b71b7cf2ea24c6ad50fa4e1aa0bbad963c90d8cf
+  - message_count: 13333
+    topic_metadata:
+      name: /leader/alpo_driver/ackermann_controller/drive_state
+      offered_qos_profiles: ''
+      serialization_format: cdr
+      type: ackermann_msgs/msg/AckermannDriveStamped
+      type_description_hash: RIHS01_48ca7612a08d3bb72744fd98b71b7cf2ea24c6ad50fa4e1aa0bbad963c90d8cf
+  - message_count: 13328
+    topic_metadata:
+      name: /leader/alpo_driver/ackermann_controller/odom
+      offered_qos_profiles: ''
+      serialization_format: cdr
+      type: nav_msgs/msg/Odometry
+      type_description_hash: RIHS01_3cc97dc7fb7502f8714462c526d369e35b603cfc34d946e3f2eda2766dfec6e0
+  - message_count: 1
+    topic_metadata:
+      name: /leader/joy
+      offered_qos_profiles: "- avoid_ros_namespace_conventions: false\n  deadline:
+        {nsec: 4294967295, sec: 2147483647}\n  depth: 0\n  durability: 1\n  history:
+        3\n  lifespan: {nsec: 4294967295, sec: 2147483647}\n  liveliness: 1\n  liveliness_lease_duration:
+        {nsec: 4294967295, sec: 2147483647}\n  reliability: 1"
+      serialization_format: cdr
+      type: sensor_msgs/msg/Joy
+      type_description_hash: RIHS01_0d356c79cad3401e35ffeb75a96a96e08be3ef896b8b83841d73e890989372c5
+  - message_count: 1
+    topic_metadata:
+      name: /follower/joy
+      offered_qos_profiles: "- avoid_ros_namespace_conventions: false\n  deadline:
+        {nsec: 4294967295, sec: 2147483647}\n  depth: 0\n  durability: 1\n  history:
+        3\n  lifespan: {nsec: 4294967295, sec: 2147483647}\n  liveliness: 1\n  liveliness_lease_duration:
+        {nsec: 4294967295, sec: 2147483647}\n  reliability: 1"
+      serialization_format: cdr
+      type: sensor_msgs/msg/Joy
+      type_description_hash: RIHS01_0d356c79cad3401e35ffeb75a96a96e08be3ef896b8b83841d73e890989372c5
+  version: 8
